@@ -1,4 +1,5 @@
 ## 💫 About Me:
+Hello everyone! I'm just a new computer enthusis who starts to learn coding for two years and my journey was full ups and downs but it was a good one.
 I'm currently working on webapp projects. My current onces are "Datavizpro",a web app that let's you create diagrams from data. My recent project is "isitsafetouse" a webapp that tel's you how safe a site is. <br>I would love to learn more from aisnyone who wants to help,so I would preciet your ideas!<br>I'm currently doing BCA and learning backend skills. <br>Fun fact! First AI was maded in 1956 at Darmouth college workshop.
 Here are my new webapp link! enjoy!:- 🛡️ Built [IsItSafe](https://isitsafetouse.lovable.app), a passive website security analyzer built with Flask.
 
